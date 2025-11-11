@@ -1,0 +1,11 @@
+﻿streamlit==1.39.0
+pdfminer.six==20231228
+spacy==3.8.8
+python-dotenv==1.0.1
+openai==1.45.0
+plotly==5.24.1
+pandas==2.2.3
+fpdf==1.7.2
+python-docx==1.1.2
+git init
+git branch -M main
